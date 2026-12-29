@@ -1,0 +1,10 @@
+{
+  "name": "rabbitsync",
+  "version": "1.0.0",
+  "description": "Create and manage RabbitSync AI-powered syncs between your apps.",
+  "author": { "name": "RabbitSync", "url": "https://rabbitsync.io" },
+  "homepage": "https://docs.rabbitsync.io/mcp/grok-build",
+  "repository": "https://github.com/rabbitsyncio/rabbitsync-grok-plugin",
+  "license": "MIT",
+  "keywords": ["rabbitsync"]
+}
